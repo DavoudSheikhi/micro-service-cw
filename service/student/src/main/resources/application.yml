@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: student-service
+
+  config:
+    import: optional:configserver:http://localhost:7070
+
+
+#
+#  cloud:
+#    config:
+#      enabled: false
+
